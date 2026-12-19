@@ -1,0 +1,11 @@
+# install with: uv pip install --exclude-newer 2025-11-07 -r requirements_snp500.txt
+jax[cuda12]==0.5.3
+jaxlib==0.5.3
+numpy==2.0.2
+pennylane==0.42.3
+optax==0.2.6
+flax==0.10.2
+pandas==2.2.2
+matplotlib==3.10.0
+tqdm==4.67.1
+seaborn

@@ -1,0 +1,14 @@
+{
+  "checkpoints": [
+    {
+      "file": "ckpt/best.pkl",
+      "epoch": 217
+    },
+    {
+      "file": "ckpt/final.pkl",
+      "epoch": 999
+    }
+  ],
+  "best_epoch": 217,
+  "best_loss": 0.0008097290992736816
+}

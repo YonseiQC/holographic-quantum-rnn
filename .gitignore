@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+reproduction/legacy/digit/results/
+reproduction/legacy/digit/retrain_runs/
+reproduction/legacy/timeseries/results/
+experiments/memory/scaling_results/
+reproduction/table3_runs/results/

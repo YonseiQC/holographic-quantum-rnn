@@ -1,0 +1,17 @@
+jax==0.5.3
+jaxlib==0.5.3
+matplotlib==3.10.0
+numpy==2.0.2
+optax==0.2.6
+pandas==2.2.2
+pennylane==0.42.3
+tqdm==4.67.1
+# experiments/ (digit comparison, time-series baselines and metrics); versions used for the checks in this repository
+flax==0.10.4
+msgpack
+scipy
+scikit-learn
+seaborn
+statsmodels
+# hqrnn_hw_experiment.py only
+# qiskit qiskit-ibm-runtime qiskit-aer
